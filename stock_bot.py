@@ -13,7 +13,7 @@ import pytz
 # Bot: stock-chat-bot | Institutional SMC + Multi-Timeframe (1D + 1H) + Anti-FOMO
 # ==============================================================================
 
-TELEGRAM_BOT_TOKEN = "9024082931:AAEvWcndG__Q44fcbPg__qyZu_M4gh8yy9E"
+TELEGRAM_BOT_TOKEN = ":AAEvWcndG__Q44fcbPg__qyZu_M4gh8yy9E"
 TELEGRAM_CHAT_ID = "8614440597"
 
 IST = pytz.timezone("Asia/Kolkata")
